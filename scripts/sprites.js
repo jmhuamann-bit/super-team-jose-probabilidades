@@ -1459,6 +1459,77 @@ const P_TRANVIA = { k: "#201c18", v: "#e8e4d8", c: "#8fb4cc", r: "#c0392b", a: "
 
 
 /* ---------------------------------------------------------------
+   LOS QUE LE FALTABAN AL PUERTO DEL AZAR (14 × 12)
+   El Callao tenía tres bichos para siete preguntas, así que tres errores
+   distintos compartían cara. Estos cuatro cierran la cuenta. La boya
+   viene del Callao de Eco 2: el fondo del puerto es idéntico byte a byte
+   en los cuatro repos, así que sus colores ya pelearon contra él.
+   --------------------------------------------------------------- */
+const DADO = [    // el dado del experimento aleatorio (14 × 12)
+  ".kkkkkkkkkkkk.",
+  "kbbbbbbbbbbbbk",
+  "kbllllllllllbk",
+  "kbbbbbbbbbbbbk",
+  "kbbkkbbbbkkbbk",
+  "kbbkkbbbbkkbbk",
+  "kbbbbbkkbbbbbk",
+  "kbbbbbkkbbbbbk",
+  "kbbkkbbbbkkbbk",
+  "kbbkkbbbbkkbbk",
+  "kbbbbbbbbbbbbk",
+  ".kkkkkkkkkkkk.",
+];
+const P_DADO = { k: "#1a1028", b: "#c9b6ff", l: "#d8c4ff" };
+
+const BOLSA = [    // la bolsita del sorteo: con o sin reposición (14 × 12)
+  "....kcccck....",
+  "...kddddddk...",
+  "...kddddddk...",
+  "..kbbbbbbbbk..",
+  "..kbbbbbbbbk..",
+  ".kbbbbbbbbbbk.",
+  ".kbbbddddbbbk.",
+  ".kbbbddddbbbk.",
+  ".kbbbddddbbbk.",
+  ".kbbbddddbbbk.",
+  ".kbbbbbbbbbbk.",
+  "..kbbbbbbbbk..",
+];
+const P_BOLSA = { k: "#0a2224", b: "#28bdbd", d: "#0e3a3d", c: "#cfd8dc" };
+
+const CARTA = [    // la carta donde un plato se repite (14 × 12)
+  ".kddddddddddk.",
+  ".kddddddddddk.",
+  ".kbbbbbbbbbdk.",
+  ".kbbllllllbdk.",
+  ".kbbbbbbbbbdk.",
+  ".kbbddddddbdk.",
+  ".kbbbbbbbbbdk.",
+  ".kbbllllllbdk.",
+  ".kbbbbbbbbbdk.",
+  ".kbbllllbbbdk.",
+  ".kbbbbbbbbbdk.",
+  ".kbbbbbbbbbdk.",
+];
+const P_CARTA = { k: "#2a0c22", b: "#f2e6d8", d: "#d94aae", l: "#8c6239" };
+
+const BOYA = [    // la boya: marca dónde termina el territorio que el PBI cuenta (14 × 12)
+  ".....kllk.....",
+  ".....kmmk.....",
+  "....kvvvvk....",
+  "....kbbbbk....",
+  "....kbbbbk....",
+  "...kbbbbbbk...",
+  "..kbbbbbbbbk..",
+  "..kvvvvvvvvk..",
+  "..kvvvvvvvvk..",
+  "...kbbbbbbk...",
+  "....kbbbbk....",
+  ".....kkkk.....",
+];
+const P_BOYA = { k: "#0b2a1a", b: "#2fc96e", v: "#0e4a2b", m: "#14472e", l: "#ffd84a" };
+
+/* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
 const DEFINICIONES = {
@@ -1470,6 +1541,10 @@ const DEFINICIONES = {
   ancla:        [ANCLA, P_ANCLA],
   contenedor:   [CONTENEDOR, P_CONTE],
   pulpo:        [PULPO, P_PULPO],
+  dado:         [DADO, P_DADO],
+  boya:         [BOYA, P_BOYA],
+  carta:        [CARTA, P_CARTA],
+  bolsa:        [BOLSA, P_BOLSA],
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],

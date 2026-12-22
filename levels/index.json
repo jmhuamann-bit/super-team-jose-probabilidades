@@ -9,7 +9,7 @@
       "titulo": "El puerto del azar",
       "icono": "⚓",
       "retos": 8,
-      "duracion": "3 min",
+      "duracion": "4 min",
       "mapa": "levels/level1.json",
       "preguntas": "questions/level1_questions.json",
       "abierto": true

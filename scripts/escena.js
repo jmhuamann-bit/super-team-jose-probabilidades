@@ -157,8 +157,13 @@ export function animarPortada(lienzo) {
    ============================================================== */
 const FICHAS = [
   { sprite: "jose_quieto", nombre: "José", texto: "Tú. Corre, salta y responde." },
-  { sprite: "gaviota", nombre: "Gaviota del Azar", texto: "Cree que todo tiene 50% de probabilidad." },
-  { sprite: "contenedor", nombre: "Contenedor Repetido", texto: "Nunca sabe si devolver la bolita a la caja." },
+  { sprite: "gaviota", nombre: "La Gaviota que Llama Aleatorio a Cualquier Cosa", texto: "Un experimento aleatorio se repite bajo las mismas condiciones y se le pueden describir todos los resultados." },
+  { sprite: "dado", nombre: "El Dado que Canta las Probabilidades en Porcentaje", texto: "En estadística la probabilidad JAMÁS va en %, sino en decimales: 0,25 y no 25 %." },
+  { sprite: "ancla", nombre: "El Ancla que Confunde el Espacio Muestral con el Evento", texto: "Ω es el conjunto de TODOS los resultados; el evento es una parte suya, y de un mismo Ω salen muchos." },
+  { sprite: "boya", nombre: "La Boya que Cree que Excluyente ya es Complementario", texto: "Complementarios son solo DOS eventos, y tienen que ser excluyentes y exhaustivos a la vez." },
+  { sprite: "carta", nombre: "La Carta que Suma el Plato que Está Dos Veces", texto: "El principio de adición suma grupos, pero si se pisan hay que descontar la intersección." },
+  { sprite: "bolsa", nombre: "La Bolsa que No Mira si el Papelito Vuelve", texto: "Con reposición siempre quedan N opciones; sin reposición el que salió ya no vuelve a la bolsa." },
+  { sprite: "contenedor", nombre: "El Contenedor que Ordena Sin Fijarse en los Repetidos", texto: "Con elementos repetidos no es n!: hay que dividir entre el factorial de cada repetición." },
   { sprite: "pulpo", nombre: "El Pulpo Sumador", texto: "Jefe del puerto: suma cuando hay que multiplicar." },
   { sprite: "paloma", nombre: "Paloma Permutadora", texto: "Ordena grupos donde el orden no importa." },
   { sprite: "combi", nombre: "La Combi Combinatoria", texto: "Jefa del malecón: se olvida del complemento." },

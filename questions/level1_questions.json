@@ -1,138 +1,135 @@
 {
-  "nivel": "level1",
-  "clase": "Clase 01 · Recordemos probabilidades",
-  "fuente": "Apuntes de la 1era clase — Estadística 2",
   "preguntasJefe": 3,
   "preguntas": [
     {
       "id": "p1-q1",
       "nivel": "reconocimiento",
-      "enunciado": "Definición clásica: ¿cómo se calcula una probabilidad?",
+      "enunciado": "EXPERIMENTO ALEATORIO.\n\nSegún el apunte, ¿qué DOS condiciones debe cumplir?",
       "opciones": [
-        "Casos favorables ÷ casos totales",
-        "Casos totales ÷ casos favorables",
-        "Casos favorables × casos totales",
-        "Casos favorables − casos totales"
+        "Que se repita siempre bajo las mismas condiciones y que se puedan describir todos los resultados",
+        "Que se repita siempre bajo las mismas condiciones y que el resultado se pueda anticipar con certeza",
+        "Que tenga pocos resultados posibles y que todos tengan la misma probabilidad de salir",
+        "Que se haga una sola vez y que el resultado se pueda anotar en una tabla de frecuencias"
       ],
       "correcta": 0,
-      "explicacion": "P(A) = casos favorables / casos totales. Consejo del curso: primero halla TODOS los casos posibles. Y ojo, en estadística la probabilidad se escribe en decimales, nunca en %."
+      "explicacion": "Las dos condiciones marcables del apunte: 1) se puede repetir siempre bajo las mismas condiciones, y 2) se pueden describir todos los posibles resultados. Lo que NO se puede es precisar el resultado con certeza: justo por eso es aleatorio."
     },
     {
       "id": "p1-q2",
       "nivel": "reconocimiento",
-      "enunciado": "Lanzas un dado al aire.\n\n¿Cuál es la probabilidad de que salga un número PAR?",
+      "enunciado": "Hallas una probabilidad y te sale 0,25.\n\n¿Cómo la dejas escrita en estadística?",
       "opciones": [
-        "0,25",
-        "0,5",
-        "0,3",
-        "1/3"
+        "Como 25 %, que es la manera correcta de presentarla en el curso",
+        "Como 0,25: en estadística la probabilidad va en decimales",
+        "Como 1 de cada 4, porque la probabilidad es una razón",
+        "Como 25, ya que los decimales se redondean al entero"
       ],
       "correcta": 1,
-      "explicacion": "Casos favorables: 2, 4 y 6 → son 3. Casos totales: 6. Entonces 3/6 = 0,5."
+      "explicacion": "Consejo del apunte: una probabilidad JAMÁS se expresa en %, sino en decimales. En el examen escribir 25 % en vez de 0,25 te cuesta el punto aunque el número esté bien."
     },
     {
       "id": "p1-q3",
-      "nivel": "reconocimiento",
-      "enunciado": "ESPACIO MUESTRAL (Ω) vs EVENTO.\n\n¿Cuál es la diferencia?",
+      "nivel": "comprension",
+      "enunciado": "Lanzas un dado: Ω = {1, 2, 3, 4, 5, 6}.\n\n¿Qué es un EVENTO dentro de ese experimento?",
       "opciones": [
-        "El espacio muestral es un subconjunto del evento",
-        "Son lo mismo escrito de dos formas",
-        "El espacio muestral es el conjunto de TODOS los resultados posibles; el evento es un subconjunto suyo",
-        "El evento siempre tiene un solo elemento"
+        "El conjunto completo de los seis resultados posibles del dado",
+        "Cada uno de los números que puede salir, tomado por separado",
+        "Un subconjunto de Ω: puede ir desde vacío hasta todo Ω",
+        "El resultado que de verdad salió al lanzar el dado"
       ],
       "correcta": 2,
-      "explicacion": "Ω es todo lo que puede pasar. Un evento (A, B, C…) es una parte de ese conjunto: puede ser vacío o llegar a ser todo el espacio muestral."
+      "explicacion": "El evento o suceso es una PARTE (subconjunto) del espacio muestral, y se escribe con mayúscula: A = {pares}. Como mínimo puede ser vacío y como máximo todo Ω. De un mismo espacio muestral se pueden definir muchísimos eventos."
     },
     {
       "id": "p1-q4",
       "nivel": "comprension",
-      "enunciado": "Dos eventos son MUTUAMENTE EXCLUYENTES cuando…",
+      "enunciado": "Dos eventos son MUTUAMENTE COMPLEMENTARIOS.\n\n¿Qué se cumple siempre?",
       "opciones": [
-        "Su unión da el espacio muestral",
-        "Uno es el complemento del otro",
-        "Tienen la misma cantidad de elementos",
-        "No tienen ningún elemento en común"
+        "Que son excluyentes y exhaustivos a la vez, y son solo dos",
+        "Que no tienen ningún elemento en común, y nada más que eso",
+        "Que su unión da el espacio muestral, y nada más que eso",
+        "Que tienen la misma cantidad de elementos cada uno de ellos"
       ],
-      "correcta": 3,
-      "explicacion": "Excluyentes = no comparten nada. Si además su unión da todo Ω son EXHAUSTIVOS, y si cumplen las dos cosas a la vez (y son solo dos) son COMPLEMENTARIOS."
+      "correcta": 0,
+      "explicacion": "Complementarios = mutuamente EXCLUYENTES (no comparten nada) y mutuamente EXHAUSTIVOS (su unión da Ω) al mismo tiempo. Y son SOLO 2 eventos, nunca 3: con tres ya hablamos de partición del espacio muestral."
     },
     {
       "id": "p1-q5",
       "nivel": "comprension",
-      "enunciado": "En un experimento, el evento X > 10.\n\n¿Cuál es su complemento?",
+      "enunciado": "Restaurante A: lomo, tallarín, ceviche.\nRestaurante B: ceviche, arroz con pollo, ensalada.\n\n¿Por qué 3 + 3 = 6 está mal?",
       "opciones": [
-        "X < 10",
-        "X ≥ 10",
-        "X ≤ 10",
-        "X > 11"
+        "Porque el principio de adición nunca se aplica a los platos de una carta",
+        "Porque con dos cartas siempre toca multiplicar en vez de sumar las opciones",
+        "Porque primero hay que ordenar los platos y recién ahí se pueden sumar",
+        "Porque el ceviche está en las dos cartas y sumando se cuenta dos veces"
       ],
-      "correcta": 2,
-      "explicacion": "El complemento tiene que cubrir todo lo que queda, sin dejar huecos ni repetir: si uno es «mayor que 10», el otro es «menor o igual que 10». Cuidado con dejar fuera el 10."
+      "correcta": 3,
+      "explicacion": "El principio de adición (palabra clave «O») suma los grupos, pero solo si no se pisan. Acá el ceviche se repite, así que hay que descontar la intersección: son 5 platos distintos, no 6."
     },
     {
       "id": "p1-q6",
       "nivel": "comprension",
-      "enunciado": "María tiene 4 polos, 3 pantalones y 2 pares de zapatillas.\n\n¿Cuántos outfits distintos puede formar eligiendo 1 polo, 1 pantalón Y 1 par de zapatillas?",
+      "enunciado": "Sorteo de 2 premios con 3 personas, sacando papelitos de una bolsa.\n\n¿Qué cambia si el papelito SE REPONE?",
       "opciones": [
-        "24",
-        "9",
-        "12",
-        "20"
+        "Nada: el total de casos sale igual se reponga o no se reponga",
+        "Que la segunda vez vuelve a haber 3 opciones, y no 2",
+        "Que el orden de los premios deja de importar",
+        "Que solo se puede calcular con la fórmula de combinatorias"
       ],
-      "correcta": 0,
-      "explicacion": "Palabra clave «Y» → principio de MULTIPLICACIÓN: 4 × 3 × 2 = 24. Si fuera «O» (elegir una sola prenda) se sumaría: 4 + 3 + 2 = 9."
+      "correcta": 1,
+      "explicacion": "Con reposición cada selección es independiente: siempre tienes las mismas N opciones, así que el total es N elevado a n (3 × 3 = 9). Sin reposición la persona que ya salió no vuelve a la bolsa y quedan 2 (3 × 2 = 6)."
     },
     {
       "id": "p1-q7",
       "nivel": "comprension",
-      "enunciado": "Una persona tiene 3 camisetas y 2 pantalones. Elige UNA sola prenda al azar (puede ser camiseta o pantalón).\n\n¿Cuál es la probabilidad de que sea camiseta?",
+      "enunciado": "El enunciado dice que los cargos se eligen «uno tras otro».\n\n¿Qué te está avisando esa frase?",
       "opciones": [
-        "0,5",
-        "3/2",
-        "0,3",
-        "0,6"
+        "Que el muestreo se hace con reposición de los elementos elegidos",
+        "Que hay elementos repetidos dentro del grupo que eliges",
+        "Que el orden importa: toca permutaciones, no combinatorias",
+        "Que los dos grupos se calculan juntos y luego se suman"
       ],
-      "correcta": 3,
-      "explicacion": "Como es «o», se suman las opciones: 3 + 2 = 5 prendas en total. Favorables: 3 camisetas. P = 3/5 = 0,6."
+      "correcta": 2,
+      "explicacion": "«Uno tras otro» es la palabra clave de las permutaciones: director, subdirector y secretario no son el mismo cargo, así que el orden distingue los casos. Si el orden NO importara (todos con el mismo rol) irían combinatorias."
     },
     {
       "id": "p1-q8",
       "nivel": "aplicacion",
-      "enunciado": "MUESTREO CON REPOSICIÓN (con orden). Hay 10 estudiantes y se seleccionan 2, devolviendo el nombre a la bolsa cada vez.\n\n¿Cuántos casos posibles hay?",
+      "enunciado": "JEFE 1/3 — Te piden cuántas palabras distintas salen con las letras A, B, C, D, E, usándolas TODAS.\n\n¿Qué se hace?",
       "opciones": [
-        "20",
-        "100",
-        "90",
-        "45"
+        "Una combinatoria, porque el orden de las letras no cambia la palabra",
+        "El factorial de 5, porque se ordenan todos y no hay ninguna repetida",
+        "Cinco elevado a cinco, porque cada posición admite las cinco letras",
+        "Nada, porque faltan datos para saber cuántas letras se escogen"
       ],
       "correcta": 1,
-      "explicacion": "Con reemplazo se multiplica el mismo número: Nⁿ = 10² = 100. Si fuera SIN reemplazo y con orden serían 10 × 9 = 90."
+      "explicacion": "Permutación especial, caso 01: se usan TODOS los elementos y todos son diferentes, así que son 5! = 120. No se escoge un subgrupo, se reordena el grupo entero."
     },
     {
       "id": "p1-q9",
       "nivel": "aplicacion",
-      "enunciado": "Una caja tiene 7 productos buenos y 3 defectuosos. Se sacan 2 CON REEMPLAZO.\n\n¿Cuál es la probabilidad de que ambos sean buenos?",
+      "enunciado": "JEFE 2/3 — Ahora las letras son A, A, A, B, B.\n\n¿Por qué la respuesta ya no es 5!?",
       "opciones": [
-        "0,7",
-        "0,467",
-        "0,49",
-        "0,14"
+        "Porque con letras repetidas el orden pasa a no importar nada",
+        "Porque ahora hay que sumar los grupos en vez de multiplicarlos",
+        "Porque 5! solo se usa cuando el grupo tiene cuatro letras o menos",
+        "Porque cambiar de sitio dos A iguales no arma una palabra nueva"
       ],
-      "correcta": 2,
-      "explicacion": "Con reemplazo se usan fracciones consecutivas y la caja no cambia: (7/10) × (7/10) = 0,49. Si fuera SIN reemplazo daría (7/10)(6/9) = 0,467."
+      "correcta": 3,
+      "explicacion": "Permutación CON REPETICIÓN: 5! cuenta como distintos unos reordenamientos que a la vista son la misma palabra. Por eso se divide entre el factorial de cada repetición: 5!/(3!·2!) = 120/12 = 10. Es el único caso de la clase donde sí toca usar la fórmula."
     },
     {
       "id": "p1-q10",
       "nivel": "aplicacion",
-      "enunciado": "MUESTREO SIN REEMPLAZO CON ORDEN. En una empresa hay 8 empleados que se postulan a director, subdirector y secretario (cargos distintos).\n\n¿De cuántas maneras se pueden asignar los 3 puestos?",
+      "enunciado": "JEFE 3/3 — ¿Cuántos números distintos salen con los dígitos 4, 4, 1, 1, 1, 2, 2, 3, 3, 3?\n\n¿Qué técnica toca?",
       "opciones": [
-        "56",
-        "24",
-        "512",
-        "336"
+        "Permutación con repetición, porque se usan todos y varios se repiten",
+        "Muestreo con reposición, porque los dígitos se pueden volver a usar",
+        "Combinatoria, porque de los diez dígitos se escoge solamente un grupo",
+        "Permutación pura, porque se ordenan los diez dígitos uno tras otro"
       ],
-      "correcta": 3,
-      "explicacion": "Como el orden importa son permutaciones: P₃⁸ = 8 × 7 × 6 = 336. Si los 3 tuvieran el MISMO rol, sería la combinatoria C₃⁸ = 56."
+      "correcta": 0,
+      "explicacion": "Se usan los diez dígitos (no se escoge un subgrupo) y hay repetidos: 4 va dos veces, 1 tres veces, 2 dos veces y 3 tres veces. Entonces es 10!/(2!·3!·2!·3!). Permutación pura sería solo si los diez fueran distintos."
     }
   ]
 }

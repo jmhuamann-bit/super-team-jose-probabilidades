@@ -26,11 +26,20 @@ export const TEMAS = {
      ========================================================= */
   puerto: {
     nombre: "Puerto",
-    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [1, "#f2c078"]],
+    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [0.79, "#2a3346"], [1, "#101826"]],
     suelo: { cara: "#5d6b78", borde: "#8fa3b0", tierra: "#3b4650", plataforma: "#c96a3c", plataformaBorde: "#e89a63" },
     acento: "#38bdf8",
-    bichos: ["gaviota", "ancla", "contenedor"],
-    nombresBichos: ["Gaviota del Azar", "Ancla Terca", "Contenedor Repetido"],
+    bichos: ["gaviota", "dado", "ancla", "boya", "carta", "bolsa", "contenedor"],
+    nombresBichos: [
+      "La Gaviota que Llama Aleatorio a Cualquier Cosa",
+      "El Dado que Canta las Probabilidades en Porcentaje",
+      "El Ancla que Confunde el Espacio Muestral con el Evento",
+      "La Boya que Cree que Excluyente ya es Complementario",
+      "La Carta que Suma el Plato que Está Dos Veces",
+      "La Bolsa que No Mira si el Papelito Vuelve",
+      "El Contenedor que Ordena Sin Fijarse en los Repetidos",
+    ],
+    andares: ["vuela", "salta", "guardia", "patrulla", "veloz", "guardia", "patrulla"],
     jefe: "pulpo",
     nombreJefe: "El Pulpo Sumador",
 
