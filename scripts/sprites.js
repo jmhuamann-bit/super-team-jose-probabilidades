@@ -1532,6 +1532,70 @@ const P_BOYA = { k: "#0b2a1a", b: "#2fc96e", v: "#0e4a2b", m: "#14472e", l: "#ff
 /* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
+
+const P_TOMBOLA = { k: "#042a28", b: "#17d1c0", a: "#5ce8d6", d: "#07554f" };
+const TOMBOLA = [    // le das vuelta y salen revueltas: no hay orden (14 × 12)
+  "..kkkkkkkkkk..",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  "kkbbddddadbbkk",
+  "aaabdaadadbaaa",
+  "aaabdaadddbaaa",
+  "kkbbddddddbbkk",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kddddddddddk.",
+  "..kddkkkkddk..",
+  "..kddk..kddk..",
+];
+
+const P_SIGNOS = { k: "#2e0a28", b: "#d925c4", a: "#ffb8f2", d: "#4d0f42" };
+const SIGNOS = [    // la «Y» multiplica, la «O» suma (14 × 12)
+  "kbbbbbbbbbbbbk",
+  "kbbbabbbbabbbk",
+  "kbbbbaaaabbbbk",
+  "kbbbbaaaabbbbk",
+  "kbbbabbbbabbbk",
+  "kbbbbbbbbbbbbk",
+  "kddddddddddddk",
+  "kdddddaadddddk",
+  "kdddaaaaaadddk",
+  "kdddaaaaaadddk",
+  "kdddddaadddddk",
+  "kddddddddddddk",
+];
+
+const P_CEREBRO = { k: "#1b0b2e", b: "#8c25f4", a: "#c9a0ff", d: "#4a0e8f" };
+const CEREBRO = [    // posición predeterminada: solo cerebro y definiciones (14 × 12)
+  "...kkkkkkkk...",
+  "..kbbbddbbbk..",
+  "..kbbbddbbbk..",
+  ".kbaaaabbbbbk.",
+  ".kbbbbbbaaaak.",
+  ".kbbbbbbbbbbk.",
+  ".kbaaabbbbbbk.",
+  ".kbbbbbaaaabk.",
+  "..kbbbbbbbbk..",
+  "..kbbbbbbbbk..",
+  "...kddddddk...",
+  "....kkkkkk....",
+];
+
+const P_RAMITAS = { k: "#070f2e", b: "#2b4fd8", a: "#9fb4ff" };
+const RAMITAS = [    // el diagrama de árbol y sus caminitos (14 × 12)
+  "........kkkkk.",
+  ".......kbbbbbk",
+  "....kkkkbbbbbk",
+  "kkkkaaaabbbbbk",
+  "bbbbaaaabbbbbk",
+  "bbbbkkkkkkkkk.",
+  "bbbbkkkkkkkkk.",
+  "bbbbaaaabbbbbk",
+  "kkkkaaaabbbbbk",
+  "....kkkkbbbbbk",
+  ".......kbbbbbk",
+  "........kkkkk.",
+];
 const DEFINICIONES = {
   jose_quieto:  [JOSE_QUIETO, P_JOSE],
   jose_paso_a:  [JOSE_PASO_A, P_JOSE],
@@ -1548,6 +1612,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  tombola:      [TOMBOLA, P_TOMBOLA],
+  signos:       [SIGNOS, P_SIGNOS],
+  cerebro:      [CEREBRO, P_CEREBRO],
+  ramitas:      [RAMITAS, P_RAMITAS],
   combi:        [COMBI, P_COMBI],
   moneda_a:     [MONEDA_A, P_OBJ],
   moneda_b:     [MONEDA_B, P_OBJ],

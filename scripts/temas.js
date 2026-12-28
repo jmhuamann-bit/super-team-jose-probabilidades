@@ -114,10 +114,19 @@ export const TEMAS = {
     cielo: [[0, "#2f8fd6"], [0.5, "#6cc4ec"], [0.82, "#bfe8f7"], [1, "#e8f6c9"]],
     suelo: { cara: "#8a6a48", borde: "#5ec46a", tierra: "#5f452e", plataforma: "#9aa7c7", plataformaBorde: "#d8e2ff" },
     acento: "#4ade80",
-    bichos: ["paloma", "cometa", "cono"],
-    nombresBichos: ["Paloma Permutadora", "Cometa Enredada", "Cono Mandón"],
+    bichos: ["paloma", "tombola", "signos", "cometa", "cerebro", "ramitas", "cono"],
+    nombresBichos: [
+      "La Paloma que Mezcla las Tres Técnicas",
+      "La Tómbola donde Nadie Hace Cola",
+      "Los Signos que Confunden el «Y» con el «O»",
+      "La Cometa que se Olvida del Complemento",
+      "El Cerebro al que Nadie Deja Pensar",
+      "Las Ramitas que Suman donde Había que Multiplicar",
+      "El Cono que Sigue Contando a Todo el Mundo",
+    ],
+    andares: ["patrulla", "salta", "guardia", "vuela", "veloz", "guardia", "patrulla"],
     jefe: "combi",
-    nombreJefe: "La Combi Combinatoria",
+    nombreJefe: "La Combi Condicionada",
 
     fondo(ctx, cam, t) {
       // sol

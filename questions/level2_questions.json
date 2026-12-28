@@ -9,130 +9,159 @@
       "nivel": "reconocimiento",
       "enunciado": "CONCLUSIÓN DE ORO. ¿Qué técnica va con cada muestreo?",
       "opciones": [
-        "Con reemplazo → combinatorias · Sin reemplazo sin orden → permutaciones",
-        "Todos se resuelven con permutaciones",
-        "Con reemplazo → fracciones consecutivas · Sin reemplazo SIN orden → combinatorias · Sin reemplazo CON orden → permutaciones",
-        "Con reemplazo → permutaciones · Sin reemplazo → fracciones consecutivas"
+        "Con reemplazo → fracciones consecutivas · Sin orden → combinatorias · Con orden → permutaciones",
+        "Con reemplazo → combinatorias · Sin orden → fracciones consecutivas · Con orden → permutaciones",
+        "Con reemplazo → permutaciones · Sin orden → combinatorias · Con orden → fracciones consecutivas",
+        "Con reemplazo → fracciones consecutivas · Sin orden → permutaciones · Con orden → combinatorias"
       ],
-      "correcta": 2,
-      "explicacion": "Esa es la tabla que hay que tener grabada: con reemplazo se multiplican fracciones consecutivas; sin reemplazo, combinatorias si NO importa el orden y permutaciones si SÍ importa."
+      "correcta": 0,
+      "explicacion": "Las tres de memoria: con reemplazo se multiplican fracciones consecutivas, y sin reemplazo depende del orden — combinatorias si NO importa, permutaciones si SÍ importa."
     },
     {
       "id": "p2-q2",
       "nivel": "reconocimiento",
       "enunciado": "DATO CURIOSO DE EXAMEN. Si el enunciado solo dice «muestreo sin reemplazo» y no aclara nada más…",
       "opciones": [
-        "Se infiere que es SIN orden",
         "Se infiere que es CON orden",
-        "Está mal planteado",
-        "Se resuelve con reemplazo"
+        "Se resuelve con reemplazo",
+        "Se infiere que es SIN orden",
+        "Está mal planteado y no se puede"
       ],
-      "correcta": 0,
-      "explicacion": "Sin más datos se asume SIN orden (combinatorias). En cambio, si dice «uno tras otro» o menciona cargos distintos, ahí sí es CON orden."
+      "correcta": 2,
+      "explicacion": "Sin más datos se asume SIN orden, o sea combinatorias. La frase que lo cambia todo es «uno tras otro»: ahí sí es CON orden."
     },
     {
       "id": "p2-q3",
-      "nivel": "reconocimiento",
-      "enunciado": "La recetita para probabilidades con combinatorias.\n\n¿Cuál es el PRIMER paso?",
+      "nivel": "comprension",
+      "enunciado": "En las combinatorias hay dos palabritas que deciden la operación.\n\n¿Qué hace cada una?",
       "opciones": [
-        "Hallar el número de casos favorables",
-        "Aplicar el complemento",
-        "Dividir entre el número de grupos",
-        "Hallar el número de casos totales"
+        "Las dos se multiplican siempre",
+        "«Y» se suma · «O» se multiplica",
+        "«Y» se multiplica · «O» se suma",
+        "Las dos se suman, sin excepción"
       ],
-      "correcta": 3,
-      "explicacion": "Primero los casos TOTALES (el denominador) y recién después los favorables. Y en el camino, ojo con «Y» (multiplicar) y «O» (sumar)."
+      "correcta": 2,
+      "explicacion": "Principio de multiplicación para «Y», porque tienen que pasar las dos cosas. Principio de adición para «O», porque basta con que pase una."
     },
     {
       "id": "p2-q4",
       "nivel": "comprension",
-      "enunciado": "Hay 5 estudiantes y necesitas seleccionar a 3 para un proyecto. No importa el orden y nadie se repite.\n\n¿Cuántas formas hay?",
+      "enunciado": "Te piden la probabilidad de que AL MENOS UNO de los productos sea bueno.\n\n¿Cuál es el atajo?",
       "opciones": [
-        "60",
-        "10",
-        "15",
-        "125"
+        "Jugar con el complemento: 1 − P(ninguno)",
+        "Sumar caso por caso, no hay atajo",
+        "Multiplicar las probabilidades una a una",
+        "Calcular solo P(todos son buenos)"
       ],
-      "correcta": 1,
-      "explicacion": "Sin reemplazo y sin orden → combinatoria: C₃⁵ = 10. Si el orden importara serían P₃⁵ = 60."
+      "correcta": 0,
+      "explicacion": "«Al menos uno bueno» es justo lo contrario de «ninguno bueno», y ese es un solo cálculo en vez de ir sumando caso por caso."
     },
     {
       "id": "p2-q5",
       "nivel": "comprension",
-      "enunciado": "Grupo A: 4 personas · Grupo B: 3 personas.\n\nSeleccionar 2 del grupo A **O** 1 del grupo B, sin que importe el orden. ¿Cuántas formas hay?",
+      "enunciado": "Te piden sacar 3 productos y que el SEGUNDO sea bueno: la posición ya está predeterminada.\n\n¿Qué técnica se usa?",
       "opciones": [
-        "18",
-        "21",
-        "12",
-        "9"
+        "Combinaciones, como en todo muestreo sin orden",
+        "Fracciones consecutivas, igual que con reemplazo",
+        "Permutaciones, siempre que haya una posición fija",
+        "Ni lo uno ni lo otro: solo cerebro y definiciones"
       ],
       "correcta": 3,
-      "explicacion": "La palabra «O» manda sumar: C₂⁴ + C₁³ = 6 + 3 = 9."
+      "explicacion": "Con una posición predeterminada no se permuta ni se combina. Se escriben los casos que cumplen la condición y se arma la probabilidad con las definiciones."
     },
     {
       "id": "p2-q6",
       "nivel": "comprension",
-      "enunciado": "Mismos grupos (A: 4 personas · B: 3 personas).\n\nAhora seleccionar 2 del grupo A **Y** 1 del grupo B. ¿Cuántas formas hay?",
+      "enunciado": "DIAGRAMA DE ÁRBOL. Vas avanzando por una MISMA ramita, de un evento al siguiente.\n\n¿Qué se hace con esas probabilidades?",
       "opciones": [
-        "18",
-        "9",
-        "7",
-        "24"
+        "Se aplica la regla de la suma, como siempre",
+        "Se queda la mayor de las dos",
+        "Se resta la del evento anterior",
+        "Se aplica la regla de la multiplicación"
       ],
-      "correcta": 0,
-      "explicacion": "La palabra «Y» manda multiplicar: C₂⁴ × C₁³ = 6 × 3 = 18. Cambiar una sola palabra cambia toda la respuesta."
+      "correcta": 3,
+      "explicacion": "Las tres características del árbol: en una misma ramita se multiplica, entre dos ramitas distintas se suma, y todas las ramitas juntas tienen que dar el total."
     },
     {
       "id": "p2-q7",
       "nivel": "comprension",
-      "enunciado": "Hay 5 estudiantes y eliges 3, sin reemplazo, pero ahora el orden SÍ importa.\n\n¿Cuántos casos posibles hay?",
+      "enunciado": "Ya se sabe que la pelotita que salió es azul, y ahora preguntan si además es par.\n\n¿Con qué elementos se calcula esa probabilidad?",
       "opciones": [
-        "10",
-        "125",
-        "60",
-        "20"
+        "Con todos los elementos, igual que la probabilidad total",
+        "Con los elementos que quedan afuera de la condición",
+        "Solo con los elementos de la condición: las azules",
+        "Con la mitad de los elementos, siempre"
       ],
       "correcta": 2,
-      "explicacion": "P₃⁵ = 5 × 4 × 3 = 60. También sale eligiendo y luego ordenando: C₃⁵ × P₃³ = 10 × 6 = 60."
+      "explicacion": "Eso es lo que separa la probabilidad total de la condicionada: la total usa todos los elementos y la condicionada solo los de la condición. El universo se achica."
     },
     {
       "id": "p2-q8",
       "nivel": "aplicacion",
-      "enunciado": "Caja con 7 productos buenos y 3 defectuosos (10 en total). Se sacan 2 SIN REEMPLAZO y SIN ORDEN.\n\n¿Cuál es la probabilidad de que ambos sean buenos?",
+      "enunciado": "JEFE 1/3 — En la UP, el 40% lleva Eco 2 y el 25% lleva Esta 1. El 10% lleva los dos cursos.\n\nYa se escogió a alguien que lleva Eco 2. ¿Qué probabilidad hay de que también lleve Esta 1?",
+      "tabla": {
+        "titulo": "El cuadradito de los dos cursos",
+        "columnas": [
+          "",
+          "Lleva Esta 1",
+          "No lleva Esta 1",
+          "Total"
+        ],
+        "filas": [
+          [
+            "Lleva Eco 2",
+            "10%",
+            "30%",
+            "40%"
+          ],
+          [
+            "No lleva Eco 2",
+            "15%",
+            "45%",
+            "60%"
+          ],
+          [
+            "Total",
+            "25%",
+            "75%",
+            "100%"
+          ]
+        ]
+      },
       "opciones": [
-        "0,49",
-        "7/15 ≈ 0,467",
-        "1/15 ≈ 0,067",
-        "0,7"
+        "25%",
+        "40%",
+        "50%",
+        "10%"
       ],
-      "correcta": 1,
-      "explicacion": "Totales: C₂¹⁰ = 45. Favorables: C₂⁷ = 21. P = 21/45 = 7/15 ≈ 0,467."
+      "correcta": 0,
+      "explicacion": "El universo ya no es el 100%, son solo los que llevan Eco 2. De esa fila, 10 de 40 llevan también Esta 1: 10 ÷ 40 = 0,25."
     },
     {
       "id": "p2-q9",
       "nivel": "aplicacion",
-      "enunciado": "Misma caja (7 buenos, 3 defectuosos). Se sacan 2 sin reemplazo y sin orden.\n\n¿Cuál es la probabilidad de que uno sea bueno y el otro defectuoso?",
+      "enunciado": "JEFE 2/3 — En la teoría, ¿por qué el TEOREMA DE BAYES es una probabilidad condicionada especial?",
       "opciones": [
-        "0,5",
-        "3/45 ≈ 0,067",
-        "0,21",
-        "21/45 ≈ 0,467"
+        "Porque no es condicionada, sino una probabilidad total cualquiera",
+        "Porque usa la probabilidad total para armar el nuevo universo",
+        "Porque solo funciona cuando los eventos son excluyentes",
+        "Porque reemplaza a la regla de la multiplicación"
       ],
-      "correcta": 3,
-      "explicacion": "Favorables: C₁⁷ × C₁³ = 7 × 3 = 21 (elijo uno de cada grupo, por eso multiplico). Totales: C₂¹⁰ = 45. P = 21/45 ≈ 0,467."
+      "correcta": 1,
+      "explicacion": "Bayes sigue siendo una condicionada. Lo especial es que el evento que ya pasó no viene servido y hay que armarlo con la probabilidad total. Por eso permite invertir las condiciones. En la práctica da igual reconocerlo: una condicionada es una condicionada."
     },
     {
       "id": "p2-q10",
       "nivel": "aplicacion",
-      "enunciado": "Misma caja. Se sacan 2 sin reemplazo y sin orden.\n\n¿Cuál es la probabilidad de que AL MENOS UNO sea bueno?",
+      "enunciado": "JEFE 3/3 — DATO CURIOSO PARA MARCAR. Dos eventos son MUTUAMENTE EXCLUYENTES.\n\n¿Qué se puede afirmar de ellos?",
       "opciones": [
-        "7/15 ≈ 0,467",
-        "1/15 ≈ 0,067",
-        "14/15 ≈ 0,933",
-        "0,5"
+        "Que son independientes, porque no se afectan entre sí",
+        "Que siempre van a ser DEPENDIENTES uno del otro",
+        "Que no se puede afirmar nada sobre su dependencia",
+        "Que son independientes y complementarios"
       ],
-      "correcta": 2,
-      "explicacion": "«Al menos uno bueno» es más rápido por complemento: 1 − P(los dos defectuosos) = 1 − C₂³/C₂¹⁰ = 1 − 3/45 = 42/45 = 14/15 ≈ 0,933."
+      "correcta": 1,
+      "explicacion": "Si son mutuamente excluyentes nunca pueden ocurrir juntos: uno sucede después del otro, así que lo que pase con uno sí cambia al otro. Eso es ser DEPENDIENTES. Decir que son independientes sería decir que pueden ocurrir a la vez."
     }
   ]
 }

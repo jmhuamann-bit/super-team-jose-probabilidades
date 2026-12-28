@@ -18,10 +18,10 @@
       "id": "level2",
       "clase": "Clase 02",
       "distrito": "San Miguel",
-      "titulo": "El malecón de las combinatorias",
+      "titulo": "El malecón de los caminitos",
       "icono": "🌳",
       "retos": 8,
-      "duracion": "3 min",
+      "duracion": "4 min",
       "mapa": "levels/level2.json",
       "preguntas": "questions/level2_questions.json",
       "abierto": true
