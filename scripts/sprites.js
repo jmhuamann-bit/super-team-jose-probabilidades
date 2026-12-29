@@ -1596,6 +1596,70 @@ const RAMITAS = [    // el diagrama de árbol y sus caminitos (14 × 12)
   ".......kbbbbbk",
   "........kkkkk.",
 ];
+
+const P_PIZARRA = { k: "#07332a", b: "#12b886", a: "#63e6be", d: "#0b5d46" };
+const PIZARRA = [    // la pizarra con el modelo matemático dibujado (14 × 12)
+  ".kkkkkkkkkkkk.",
+  "kbbbbbbbbbbbbk",
+  "kbddddddddddbk",
+  "kbdaddddddadbk",
+  "kbdaddddddadbk",
+  "kbdadddddaddbk",
+  "kbddadddadddbk",
+  "kbdddaaaddddbk",
+  "kbddddddddddbk",
+  "kbbbbbbbbbbbbk",
+  ".kkbbkkkkbbkk.",
+  "..kbbk..kbbk..",
+];
+
+const P_MONTON = { k: "#3d0a26", b: "#e8338f", a: "#ffa8d4", d: "#6b0f41" };
+const MONTON = [    // el montón de datos cargado a un lado (asimetría) (14 × 12)
+  "..............",
+  "....kk........",
+  "...kaak.......",
+  "...kaak.......",
+  "...kaakkk.....",
+  "...kaakbbk....",
+  ".kkkaakbbk....",
+  "kbbkaakbbkkk..",
+  "kbbkaakbbkbbk.",
+  "kbbkaakbbkbbk.",
+  "kbbkaakbbkbbkk",
+  "dddddddddddddd",
+];
+
+const P_ESCALERA = { k: "#180d33", b: "#7c4dff", a: "#c5b3ff", d: "#2f1a6b" };
+const ESCALERA = [    // la acumulada: escalones que solo suben (14 × 12)
+  ".........kk...",
+  "........kddk..",
+  "........kddkk.",
+  "........kaaaak",
+  "........kaaaak",
+  ".....kkkkaaaak",
+  "....kaaaaaaaak",
+  "....kbbbbbbbbk",
+  ".kkkkbbbbbbbbk",
+  "kaaaaaaaaaaaak",
+  "kbbbbbbbbbbbbk",
+  "kbbbbbbbbbbbbk",
+];
+
+const P_PORCENTAJE = { k: "#070f2e", b: "#2b6cd8", a: "#6f8aff", d: "#0a1f6b" };
+const PORCENTAJE = [    // el CV, que se friega apenas le mueves la media (14 × 12)
+  ".kkakk.....kk.",
+  "kaaaaak...kbbk",
+  "kaadaak..kbbk.",
+  "kaadaak.kbbk..",
+  "kaaaaakkbbk...",
+  ".kkakkkbbk....",
+  "...k.kbbk.k...",
+  "....kbbkkkakk.",
+  "...kbbkkaaaaak",
+  "..kbbk.kaadaak",
+  ".kbbk..kaadaak",
+  "..kk...kaaaaak",
+];
 const DEFINICIONES = {
   jose_quieto:  [JOSE_QUIETO, P_JOSE],
   jose_paso_a:  [JOSE_PASO_A, P_JOSE],
@@ -1612,6 +1676,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  pizarra:      [PIZARRA, P_PIZARRA],
+  monton:       [MONTON, P_MONTON],
+  escalera:     [ESCALERA, P_ESCALERA],
+  porcentaje:   [PORCENTAJE, P_PORCENTAJE],
   tombola:      [TOMBOLA, P_TOMBOLA],
   signos:       [SIGNOS, P_SIGNOS],
   cerebro:      [CEREBRO, P_CEREBRO],

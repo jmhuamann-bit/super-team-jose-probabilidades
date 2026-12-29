@@ -33,7 +33,7 @@
       "titulo": "La plaza de las variables aleatorias",
       "icono": "🏛",
       "retos": 8,
-      "duracion": "3 min",
+      "duracion": "4 min",
       "abierto": true,
       "mapa": "levels/level3.json",
       "preguntas": "questions/level3_questions.json"
