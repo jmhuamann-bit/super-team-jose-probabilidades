@@ -23,7 +23,7 @@
       "enunciado": "En tres distritos se tomó, por separado, una muestra aleatoria de contagiados de COVID y se anotó su grupo de edad.\n\nPara saber si la afectación por edad es igual en los tres distritos, ¿qué prueba toca?",
       "opciones": [
         "Independencia, porque hay dos variables: distrito y edad",
-        "Homogeneidad: es UNA variable (la edad) comparada en VARIAS poblaciones (los distritos)",
+        "Homogeneidad: es una variable (la edad) comparada en varias poblaciones (los distritos)",
         "K categorías, porque la edad tiene tres categorías",
         "Una prueba paramétrica de la media, porque la edad es un número"
       ],
@@ -62,7 +62,7 @@
       "enunciado": "Minitab reporta para una prueba de independencia: chi-cuadrada de Pearson = 80,661, GL = 4, valor P = 0,000. Se trabaja con α = 0,01.\n\n¿Qué se decide?",
       "opciones": [
         "Se acepta Hp, porque el valor P es muy chico",
-        "Se rechaza Hp: como P = 0,000 < 0,01, las variables NO son independientes",
+        "Se rechaza Hp: como P = 0,000 < 0,01, las variables no son independientes",
         "No se puede decidir sin el valor crítico de la tabla",
         "Se acepta Hp, porque 80,661 es mayor que el α"
       ],

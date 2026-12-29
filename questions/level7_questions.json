@@ -25,7 +25,7 @@
         "Depende de la media y la desviación",
         "Vale lo mismo que P(X < 30)",
         "Se busca directo en la tabla Z",
-        "Vale CERO: la probabilidad es el área bajo la curva y un punto no tiene área"
+        "Vale cero: la probabilidad es el área bajo la curva y un punto no tiene área"
       ],
       "correcta": 3,
       "explicacion": "Por eso en las continuas las probabilidades siempre se piden por tramos, con «menor que» o «mayor que». Y de aquí sale algo cómodo: como el punto no aporta nada, da igual escribir P(X < a) que P(X ≤ a), son la misma probabilidad."
@@ -37,7 +37,7 @@
       "opciones": [
         "Con la de densidad, que por eso se llama así",
         "Con cualquiera de las dos, dan lo mismo",
-        "Con la ACUMULADA. La de densidad solo sirve para dibujar la figura",
+        "Con la acumulada. La de densidad solo sirve para dibujar la figura",
         "Con la densidad si es normal y con la acumulada si es uniforme"
       ],
       "correcta": 2,

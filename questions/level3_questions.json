@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "DATO DE ORO sobre la función de probabilidad ACUMULADA F(x).\n\n¿Cómo es siempre?",
       "opciones": [
-        "Continua por tramos y NO decreciente (crece o se mantiene)",
+        "Continua por tramos y no decreciente (crece o se mantiene)",
         "Siempre decreciente",
         "Una recta perfecta",
         "Puede subir y bajar libremente"
@@ -89,7 +89,7 @@
       "opciones": [
         "Los dos aumentan en 10",
         "Los dos se quedan igual",
-        "El promedio aumenta en 10; la varianza NO cambia",
+        "El promedio aumenta en 10; la varianza no cambia",
         "El promedio no cambia; la varianza aumenta en 10"
       ],
       "correcta": 2,

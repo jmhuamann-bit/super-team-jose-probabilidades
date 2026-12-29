@@ -24,7 +24,7 @@
       "opciones": [
         "Le saldría exactamente 20,5, porque el promedio muestral de una misma población siempre da lo mismo",
         "Le saldría 21,77, porque cualquier muestra bien tomada reproduce el parámetro",
-        "Le saldría otro número distinto. El parámetro (21,77) es ÚNICO porque usa a toda la población; el estimador cambia un poco si se modifica la muestra",
+        "Le saldría otro número distinto. El parámetro (21,77) es único porque usa a toda la población; el estimador cambia un poco si se modifica la muestra",
         "No se puede decir nada: con muestras distintas los resultados no son comparables entre sí"
       ],
       "correcta": 2,
@@ -38,7 +38,7 @@
         "Una estimación poblacional, porque usó el promedio histórico de todas las clases",
         "Una estimación paramétrica, porque el resultado que entrega es un parámetro",
         "No es una estimación todavía: para que lo sea tendría que calcular antes la varianza de las duraciones",
-        "Una estimación PUNTUAL: entrega un valor exacto, calculado, y por ser un solo número es menos confiable que dar un rango"
+        "Una estimación puntual: entrega un valor exacto, calculado, y por ser un solo número es menos confiable que dar un rango"
       ],
       "correcta": 3,
       "explicacion": "Estimación puntual es cálculo exacto: un solo valor. Es la parte del capítulo que entra en este nivel. Dar un rango es la otra forma de estimar y se ve en el nivel siguiente."
@@ -49,7 +49,7 @@
       "enunciado": "Los símbolos no son los mismos en la muestra y en la población, y confundirlos cuesta puntos.\n\nEn una encuesta a 200 clientes, 50 dijeron estar satisfechos. ¿Cómo se llama y cuánto vale la proporción de éxito que acabas de calcular?",
       "opciones": [
         "Es π (la poblacional) y vale 50/200 = 0,25; la muestral se escribiría p y no se puede calcular con estos datos",
-        "Es p (la muestral), vale 50/200 = 0,25 y es un ESTIMADOR; el parámetro sería π, que se obtendría solo con toda la población",
+        "Es p (la muestral), vale 50/200 = 0,25 y es un estimador; el parámetro sería π, que se obtendría solo con toda la población",
         "Es σ² y vale 0,25, porque la proporción de éxito es un caso particular de varianza",
         "Es x̄ y vale 0,25, porque toda medida calculada sobre una muestra se llama media muestral"
       ],
@@ -64,7 +64,7 @@
         "Insesgadez, exactitud, centralidad y simetría; y cumplir la primera ya garantiza las otras tres",
         "Independencia, eficiencia, continuidad y suficiencia; y van siempre en bloque: o se cumplen todas o no se cumple ninguna",
         "Insesgadez, eficiencia, correlación y significancia; y la eficiencia se deduce siempre de la insesgadez",
-        "Insesgadez, eficiencia, consistencia y suficiencia; y cada una funciona de forma INDEPENDIENTE, así que cumplir una no obliga a cumplir otra"
+        "Insesgadez, eficiencia, consistencia y suficiencia; y cada una funciona de forma independiente, así que cumplir una no obliga a cumplir otra"
       ],
       "correcta": 3,
       "explicacion": "INsesgadez, Eficiencia, Consistencia (su) y Suficiencia (gar). Ojo con la independencia, que cae en examen: el Sabio Rápido es insesgado y aun así no es ni eficiente, ni consistente, ni suficiente."
@@ -88,7 +88,7 @@
       "enunciado": "Con los mismos tres estimadores, una muestra de n = 50 y Var(xi) = σ², se aplica la propiedad distributiva de la varianza (acuérdate de que la constante sale al cuadrado):\n\nTotalista: Var = σ²/50 = 0,02σ²\nRápido: Var = (σ² + σ²)/4 = 0,5σ²\nViejo: Var = (4σ² + σ²)/4 = 1,25σ²\n\n¿Cuál es el más eficiente, y de qué tipo de eficiencia estamos hablando?",
       "opciones": [
         "El Sabio Viejo, porque 1,25 es el número más grande y eso significa más información aprovechada; es eficiencia absoluta",
-        "El Sabio Totalista, porque tiene la MENOR varianza (0,02σ²): es 25 veces menos variable que el Rápido. Es eficiencia RELATIVA, que compara estimadores entre sí; la ABSOLUTA sería compararse contra la cota mínima de Rao-Cramer",
+        "El Sabio Totalista, porque tiene la menor varianza (0,02σ²): es 25 veces menos variable que el Rápido. Es eficiencia relativa, que compara estimadores entre sí; la absoluta sería compararse contra la cota mínima de Rao-Cramer",
         "El Sabio Rápido, porque queda justo en el medio de los tres y eso lo hace el más equilibrado; es eficiencia relativa",
         "Los tres son igual de eficientes: la eficiencia no se mide con la varianza sino con el sesgo"
       ],
@@ -103,7 +103,7 @@
         "Consistente el Rápido, porque con 5 datos ya estaba a 0,12 del valor real; y suficiente el Viejo, porque usa el dato del centro, que es el más representativo",
         "Los tres son consistentes, porque ninguno se alejó del valor real al crecer la muestra; y ninguno es suficiente, porque ninguno llega a medir toda la población",
         "Consistente el Totalista; pero ninguno es suficiente, porque la suficiencia solo se demuestra con el teorema de Rao-Cramer",
-        "Las dos el Totalista: es el único que se ACERCÓ al valor real al crecer la muestra (47,2 → 47,33) y el único que usa TODA la información. El Rápido bota todos los datos del medio y el Viejo casi todos"
+        "Las dos el Totalista: es el único que se acercó al valor real al crecer la muestra (47,2 → 47,33) y el único que usa toda la información. El Rápido bota todos los datos del medio y el Viejo casi todos"
       ],
       "correcta": 3,
       "explicacion": "Consistencia es mejorar cuando n crece (Chebyshev en casos avanzados); suficiencia es no desperdiciar datos (Fisher-Neyman). Trampa: con 5 datos el Rápido estaba más cerca, pero nunca se movió."

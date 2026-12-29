@@ -22,9 +22,9 @@
       "nivel": "reconocimiento",
       "enunciado": "DATO CURIOSO DE EXAMEN. Si el enunciado solo dice «muestreo sin reemplazo» y no aclara nada más…",
       "opciones": [
-        "Se infiere que es CON orden",
+        "Se infiere que es con orden",
         "Se resuelve con reemplazo",
-        "Se infiere que es SIN orden",
+        "Se infiere que es sin orden",
         "Está mal planteado y no se puede"
       ],
       "correcta": 2,
@@ -156,7 +156,7 @@
       "enunciado": "JEFE 3/3 — DATO CURIOSO PARA MARCAR. Dos eventos son MUTUAMENTE EXCLUYENTES.\n\n¿Qué se puede afirmar de ellos?",
       "opciones": [
         "Que son independientes, porque no se afectan entre sí",
-        "Que siempre van a ser DEPENDIENTES uno del otro",
+        "Que siempre van a ser dependientes uno del otro",
         "Que no se puede afirmar nada sobre su dependencia",
         "Que son independientes y complementarios"
       ],

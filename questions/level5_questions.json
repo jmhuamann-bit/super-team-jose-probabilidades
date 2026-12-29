@@ -11,7 +11,7 @@
       "opciones": [
         "El porcentaje de datos que hay en total",
         "El valor más repetido de la distribución",
-        "El VALOR que parte la distribución, dejando cierto porcentaje a un lado y el resto al otro",
+        "El valor que parte la distribución, dejando cierto porcentaje a un lado y el resto al otro",
         "El área total bajo la curva"
       ],
       "correcta": 2,
@@ -49,7 +49,7 @@
       "enunciado": "JHON NIEVES Y SUS NOTAS.\nTrabajos 12 (vale 30 %) · Parcial 12 (vale 50 %) · Final 05 (vale 20 %).\n\nÉl calculó (12 + 12 + 5) / 3 = 9,67. ¿Está bien?",
       "opciones": [
         "Sí, así se saca cualquier promedio",
-        "NO: hay que PONDERAR cada nota por su peso, y así el promedio sale 10,6",
+        "No: hay que ponderar cada nota por su peso, y así el promedio sale 10,6",
         "No, pero el resultado correcto es 9,67 de todas formas",
         "Falta saber cuántos alumnos hay en el curso"
       ],
@@ -64,7 +64,7 @@
         "Integrar la densidad en todo el rango",
         "Calcular primero el promedio",
         "Despejar la X de la primera zona y listo",
-        "Ubicar en QUÉ ZONA cae el porcentaje que buscas, comparándolo con lo acumulado al final de cada zona"
+        "Ubicar en qué zona cae el porcentaje que buscas, comparándolo con lo acumulado al final de cada zona"
       ],
       "correcta": 3,
       "explicacion": "Si la primera zona acumula hasta 0,5 y buscas el P10, ese 10 % cae dentro de la primera zona. Pero si buscas el P90, ya te pasaste: hay que irte a la siguiente. Recién cuando sabes en qué tramo estás usas la ecuación de ESA zona."
@@ -89,7 +89,7 @@
       "opciones": [
         "Skp = 60; la distribución está muy dispersa",
         "Skp = 0,1; asimetría a la derecha",
-        "Skp = 0: la distribución es SIMÉTRICA",
+        "Skp = 0: la distribución es simétrica",
         "No se puede calcular con esos datos"
       ],
       "correcta": 2,
@@ -101,7 +101,7 @@
       "enunciado": "JEFE 1/3 — PEARSON, CASO 02. Media 400 soles, mediana 450 soles, desviación estándar 70 soles.\n\nCalcula el coeficiente e interprétalo.",
       "opciones": [
         "Skp ≈ +2,14; asimetría a la derecha",
-        "Skp ≈ −2,14; asimetría a la IZQUIERDA (negativa)",
+        "Skp ≈ −2,14; asimetría a la izquierda (negativa)",
         "Skp ≈ −0,71; simétrica",
         "Skp ≈ 50; asimetría a la izquierda"
       ],

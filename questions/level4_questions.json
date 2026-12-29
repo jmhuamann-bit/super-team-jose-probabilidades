@@ -50,7 +50,7 @@
       "opciones": [
         "Depende de cuántos estudiantes haya",
         "Es el valor que tome la función de densidad en ese punto",
-        "Es CERO: en una continua la probabilidad puntual siempre es 0",
+        "Es cero: en una continua la probabilidad puntual siempre es 0",
         "Es 1 dividido entre el total de tallas posibles"
       ],
       "correcta": 2,
@@ -77,7 +77,7 @@
         "Porque así la integral es más fácil de resolver",
         "Porque el número siempre da cero",
         "Porque X es el valor máximo de la zona",
-        "Porque quieres una FUNCIÓN que entregue cuánto se acumula hasta cualquier punto, no un solo valor"
+        "Porque quieres una función que entregue cuánto se acumula hasta cualquier punto, no un solo valor"
       ],
       "correcta": 3,
       "explicacion": "Si pones un número, calculas cuánto se acumuló hasta ese punto y ya. Al dejar la X arriba te queda una función que, para el valor que le metas, te devuelve lo acumulado. Por eso la acumulada sirve después para calcular probabilidades de frente."
@@ -129,7 +129,7 @@
         "Solo la densidad: la acumulada no sirve para probabilidades",
         "Solo la acumulada: la densidad no se puede integrar",
         "Ninguno: en una continua no se puede calcular P(X < 2,5)",
-        "Los DOS: integrar la densidad hasta 2,5, o simplemente evaluar la acumulada en 2,5"
+        "Los dos: integrar la densidad hasta 2,5, o simplemente evaluar la acumulada en 2,5"
       ],
       "correcta": 3,
       "explicacion": "Son los dos métodos que se ven en clase y deben dar lo mismo. Con la densidad integras desde donde empieza la curva hasta 2,5. Con la acumulada es más rápido: reemplazas x = 2,5 en el tramo que le corresponde y listo. Por eso vale la pena armar la acumulada."

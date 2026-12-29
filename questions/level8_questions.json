@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "Tienes DOS variables aleatorias al mismo tiempo.\n\n¿Cuál es el primer paso de la recetita?",
       "opciones": [
-        "Armar la TABLA DE CONTINGENCIA: X en las filas, Y en las columnas y los totales al borde",
+        "Armar la tabla de contingencia: X en las filas, Y en las columnas y los totales al borde",
         "Calcular de frente la covarianza",
         "Sacar el coeficiente de Pearson",
         "Comprobar de frente si son independientes"
@@ -25,7 +25,7 @@
         "Los del borde son la conjunta y los de adentro las marginales",
         "Los dos son lo mismo, solo cambian de lugar",
         "Los del borde son los que entran a E(XY)",
-        "Los de ADENTRO son la conjunta f(x,y); los del BORDE son las marginales, o sea el total de su fila o columna"
+        "Los de adentro son la conjunta f(x,y); los del borde son las marginales, o sea el total de su fila o columna"
       ],
       "correcta": 3,
       "explicacion": "La marginal de X es sumar toda su fila, o sea barrer todos los valores de Y. Por eso vive «al margen» de la tabla, en el borde."
@@ -37,7 +37,7 @@
       "opciones": [
         "Las tres se llenan igual, con combinatorias",
         "Con reemplazo van permutaciones y sin reemplazo, binomial",
-        "CON reemplazo → binomial · SIN reemplazo y sin orden → combinatorias · sin reemplazo CON orden → permutaciones",
+        "Con reemplazo → binomial · sin reemplazo y sin orden → combinatorias · sin reemplazo con orden → permutaciones",
         "Solo se puede armar la tabla si es con reemplazo"
       ],
       "correcta": 2,
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Con esa misma tabla: P(X=0, Y=0) = 10/45 = 0,2222, mientras que P(X=0) = 28/45 y P(Y=0) = 21/45.\n\n¿Son X e Y independientes?",
       "opciones": [
-        "NO: el producto de las marginales da 0,2904 y no coincide con 0,2222",
+        "No: el producto de las marginales da 0,2904 y no coincide con 0,2222",
         "Sí, porque las dos marginales suman 1",
         "Sí, porque salen de la misma urna",
         "No se puede saber sin la covarianza"
@@ -129,7 +129,7 @@
         "Nada, la tabla queda igual",
         "Deja de haber tabla de contingencia",
         "X e Y pasan a ser independientes",
-        "Cada extracción vuelve a tener la misma probabilidad, así que las marginales salen BINOMIALES: X con p = 0,2 y Y con p = 0,3"
+        "Cada extracción vuelve a tener la misma probabilidad, así que las marginales salen binomiales: X con p = 0,2 y Y con p = 0,3"
       ],
       "correcta": 3,
       "explicacion": "Al reponer la pelota, la urna no se agota y cada saque es idéntico al anterior. X queda Binomial(2 ; 0,2), o sea 0,64, 0,32 y 0,04. Sin reemplazo era hipergeométrica: 28/45, 16/45 y 1/45."

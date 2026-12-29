@@ -11,7 +11,7 @@
       "opciones": [
         "Poisson",
         "Geométrica",
-        "BINOMIAL",
+        "Binomial",
         "Hipergeométrica"
       ],
       "correcta": 2,
@@ -22,7 +22,7 @@
       "nivel": "reconocimiento",
       "enunciado": "En un hospital llegan en promedio 5 pacientes por hora. Quieres la probabilidad de que lleguen exactamente 8 en la próxima hora.\n\n¿Qué distribución usas?",
       "opciones": [
-        "POISSON",
+        "Poisson",
         "Binomial",
         "Geométrica",
         "Hipergeométrica"
@@ -38,7 +38,7 @@
         "Binomial",
         "Poisson",
         "Hipergeométrica",
-        "GEOMÉTRICA"
+        "Geométrica"
       ],
       "correcta": 3,
       "explicacion": "Apenas aparece la frase «el primer éxito», es geométrica. No te preguntan cuántos éxitos hay en n intentos, sino en QUÉ intento llega el primero. Se escribe X~G(π) y su rango arranca en 1, no en 0."
@@ -49,7 +49,7 @@
       "enunciado": "BINOMIAL vs HIPERGEOMÉTRICA. En una urna con 20 bolas se extraen 5 SIN reemplazo.\n\n¿Cuál usas y por qué?",
       "opciones": [
         "Binomial, porque cuentas éxitos",
-        "HIPERGEOMÉTRICA: el muestreo es sin reemplazo, las pruebas son dependientes y la población es finita",
+        "Hipergeométrica: el muestreo es sin reemplazo, las pruebas son dependientes y la población es finita",
         "Poisson, porque hay un conteo",
         "Da lo mismo, las dos sirven"
       ],
@@ -64,7 +64,7 @@
         "La varianza es la media al cuadrado",
         "La varianza es la raíz de la media",
         "No tienen ninguna relación",
-        "Son IGUALES: Var(x) = μ"
+        "Son iguales: Var(x) = μ"
       ],
       "correcta": 3,
       "explicacion": "Es la rareza simpática de Poisson: un solo parámetro le sirve para las dos cosas. Si en promedio pasan 3,75 eventos, la varianza también es 3,75 y la desviación estándar es su raíz. Ojo que en la binomial no pasa eso: ahí la media es n·π y la varianza n·π(1−π)."
